@@ -13,7 +13,7 @@ C) Uso medido de los recursos
 D) Hardware dedicado de forma permanente para cada cliente  
 
 **Respuestas correctas:** 
-
+ B C A
 ---
 
 ### 2. ¿Qué modelos de servicio cloud requieren que el cliente gestione o desarrolle código de aplicación?
@@ -23,7 +23,7 @@ C) SaaS
 D) Cloud Storage  
 
 **Respuestas correctas:**
-
+A B 
 ---
 
 ### 3. ¿Qué afirmaciones sobre IAM en Google Cloud son correctas?
@@ -33,7 +33,7 @@ C) Una cuenta de servicio puede ser un principal.
 D) IAM está limitado únicamente a los recursos de red.  
 
 **Respuestas correctas:** 
-
+A B C 
 ---
 
 ### 4. ¿Qué afirmaciones sobre las Service Accounts son correctas?
@@ -43,7 +43,7 @@ C) Pueden recibir permisos sobre recursos.
 D) Solo pueden ser utilizadas por usuarios humanos.  
 
 **Respuestas correctas:** 
-
+A B C 
 ---
 
 ### 5. ¿Qué comandos interactúan directamente con máquinas virtuales de Compute Engine?
@@ -53,7 +53,7 @@ C) `gcloud projects list`
 D) `gcloud auth login`  
 
 **Respuestas correctas:** 
-
+A B 
 ---
 
 ### 6. ¿Qué afirmaciones sobre las VPC de Google Cloud son correctas?
@@ -63,7 +63,7 @@ C) Diferentes VPC están aisladas lógicamente entre sí.
 D) Una subred puede abarcar múltiples regiones.  
 
 **Respuestas correctas:**
-
+A B C 
 ---
 
 ### 7. ¿Qué funcionalidades de Google Cloud están destinadas a interconectar redes?
@@ -73,7 +73,7 @@ C) Cloud Storage
 D) Cloud SQL  
 
 **Respuestas correctas:**
-
+A B 
 ---
 
 ### 8. ¿Qué afirmaciones sobre los contenedores son correctas?
@@ -83,7 +83,7 @@ C) Los contenedores requieren un container runtime.
 D) Las imágenes de contenedor se convierten en contenedores durante la ejecución.  
 
 **Respuestas correctas:**
-
+B C D 
 ---
 
 
@@ -94,7 +94,7 @@ C) ICMP Ping
 D) Exec  
 
 **Respuestas correctas:**
-
+A B D 
 ---
 
 
@@ -105,7 +105,7 @@ C) StatefulSet
 D) ConfigMap  
 
 **Respuesta correcta:**
-
+C
 ---
 
 ### 11. Selecciona la afirmación incorrecta sobre los comandos del ciclo de vida en Terraform:
@@ -116,7 +116,7 @@ D) ConfigMap
 * D) `terraform plan` aplica cambios en la nube sin pedir confirmación.
 
 **Respuesta correcta:**
-
+D
 ---
 
 ### 12. Selecciona la afirmación incorrecta sobre Google Cloud Run:
@@ -127,7 +127,7 @@ D) ConfigMap
 * D) Puede ejecutar contenedores sin estado activados por peticiones HTTP.
 
 **Respuesta correcta:**
-
+A
 ---
 
 
@@ -139,7 +139,7 @@ D) ConfigMap
 * D) `Summary` elimina la necesidad de calcular percentiles.
 
 **Respuestas correctas:**
-
+A B 
 ---
 
 ### 14. Sobre la sintaxis y ejecución de workflows en GitHub Actions, selecciona las opciones correctas:
@@ -150,7 +150,7 @@ D) ConfigMap
 * D) Los workflows solo se disparan mediante eventos `push`.
 
 **Respuestas correctas:**
-
+A C 
 ---
 
 
@@ -162,7 +162,7 @@ D) ConfigMap
 * D) Exige instalar agentes externos en Cloud Run para capturar logs.
 
 **Respuesta correcta:** 
-
+D
 ---
 
 ### 16. Selecciona la afirmación incorrecta sobre Terraform Providers y Modules:
@@ -173,7 +173,7 @@ D) ConfigMap
 * D) Los proveedores se ejecutan dentro del navegador del usuario.
 
 **Respuesta correcta:** 
-
+D
 ---
 
 ### 17. Selecciona la afirmación incorrecta sobre el flujo de trabajo y áreas en Git:
@@ -184,7 +184,7 @@ D) ConfigMap
 * D) `git revert` reescribe el historial eliminando commits anteriores.
 
 **Respuesta correcta:** 
-
+D
 ---
 
 ### 18. Selecciona la afirmación incorrecta sobre la arquitectura serverless en GCP:
@@ -195,7 +195,7 @@ D) ConfigMap
 * D) Eventarc enruta eventos desde servicios de GCP hacia Cloud Run.
 
 **Respuesta correcta:**
-
+B
 ---
 
 ### 19. Sobre la integración continua en GitHub Actions, selecciona las opciónes correctas:
@@ -206,7 +206,7 @@ D) ConfigMap
 * D) Un workflow solo puede usar acciones creadas por GitHub.
 
 **Respuestas correctas:**
-
+A B 
 ---
 
 ### 20. Selecciona la afirmación incorrecta sobre ramas remotas y sincronización en Git:
@@ -217,4 +217,4 @@ D) ConfigMap
 * D) `git clone` descarga únicamente el último commit sin historial.
 
 **Respuesta correcta:**
-
+ D
