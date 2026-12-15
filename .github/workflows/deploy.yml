@@ -34,9 +34,9 @@ jobs:
 
     - name: Build and push Docker image api
       run: |
-        docker build -t $IMAGE_NAME_API -f src/Dockerfile src
+        docker build -t $IMAGE_NAME_API:1 -f src/Dockerfile src
         docker build -t $IMAGE_NAME_API:latest -f src/Dockerfile src
-        docker push $IMAGE_NAME_API
+        docker push $IMAGE_NAME_API:1
         docker push $IMAGE_NAME_API:latest
 
     - name: Deploy to GKE
