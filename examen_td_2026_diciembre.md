@@ -83,7 +83,7 @@ C) Los contenedores requieren un container runtime.
 D) Las imágenes de contenedor se convierten en contenedores durante la ejecución.  
 
 **Respuestas correctas:**
-B C D 
+B D 
 ---
 
 
@@ -139,7 +139,7 @@ A
 * D) `Summary` elimina la necesidad de calcular percentiles.
 
 **Respuestas correctas:**
-A B 
+A  
 ---
 
 ### 14. Sobre la sintaxis y ejecución de workflows en GitHub Actions, selecciona las opciones correctas:

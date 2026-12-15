@@ -73,7 +73,7 @@ Accept: application/json
 
 ### 10. Delete Note by ID (WRITE Operation)
 # Routed directly to redis-0 via Headless Service (redis-0.redis-hl-svc)
-DELETE {{baseUrl}}/notes/1
+DELETE {{baseUrl}}/notes/2
 Accept: application/json
 
 ### 11. Verify Note Was Deleted (READ Operation)
